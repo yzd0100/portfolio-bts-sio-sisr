@@ -4,7 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfolio BTS SIO SISR – Driss Bahammou</title>
-<meta name="description" content="Portfolio de Driss Bahammou, étudiant en BTS SIO option SISR.">
+<meta name="description" content="Portfolio de Driss Bahammou, étudiant en BTS SIO option SISR : projets, stage chez Neuro Swiss AI, certifications et veille technologique.">
+<meta name="theme-color" content="#0b7a75">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Driss Bahammou – Portfolio BTS SIO SISR">
+<meta property="og:description" content="Infrastructures, systèmes, réseaux et cybersécurité : mes projets et mon stage chez Neuro Swiss AI.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b7a75'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='30' font-weight='700' text-anchor='middle' fill='white'%3EDB%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
@@ -12,11 +18,11 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<!-- NAVIGATION : les liens #... pointent vers les sections de cette page, e5.html vers la page E5 -->
+<a class="skip" href="#accueil">Aller au contenu</a>
 <header class="nav">
   <a class="logo" href="#accueil">D.BAHAMMOU</a>
-  <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
-  <nav id="menu">
+  <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i class="fa-solid fa-bars"></i></button>
+  <nav id="menu" aria-label="Navigation principale">
     <a href="#apropos">À propos</a><a href="#certifications">Certifications</a><a href="#parcours">Parcours</a><a href="#cv">CV</a>
     <a href="#projets">Projets</a><a href="#veille">Veille</a><a href="e5.html">E5</a><a href="#contact">Contact</a>
   </nav>
@@ -68,7 +74,6 @@
   <div class="grid" id="tech"></div>
 </section>
 
-<!-- CERTIFICATIONS : la certification Azure a été supprimée -->
 <section id="certifications">
   <h2>Certifications</h2>
   <div class="badges">
@@ -105,7 +110,9 @@
     <a class="btn" href="cv.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-eye"></i> Consulter le CV</a>
     <a class="btn ghost" href="cv.pdf" download><i class="fa-solid fa-download"></i> Télécharger (PDF)</a>
   </div>
-  <object class="pdf" data="cv.pdf" type="application/pdf" aria-label="CV de Driss Bahammou"></object>
+  <object class="pdf" data="cv.pdf" type="application/pdf" aria-label="CV de Driss Bahammou">
+    <p style="padding:1.5rem">Ton navigateur n'affiche pas les PDF intégrés. <a href="cv.pdf" target="_blank" rel="noopener">Ouvrir le CV dans un nouvel onglet</a>.</p>
+  </object>
 </section>
 
 <section id="projets">
@@ -120,12 +127,16 @@
     <div>
       <p><strong>Sujet :</strong> les attaques par rançongiciel contre les PME et leur prévention.</p>
       <p><strong>Outils :</strong> Feedly (flux RSS), CERT-FR, LinkedIn.</p>
-      <p>Lorem ipsum : décris ta méthode (fréquence, tri, archivage) et ta conclusion de veille.</p>
+      <!-- À COMPLÉTER puis décommenter : méthode (fréquence, tri, archivage) et conclusion de veille.
+      <p>Décris ta méthode ici.</p>
+      -->
     </div>
+    <!-- À COMPLÉTER puis décommenter : tes vraies synthèses (titre, date, résumé en deux lignes, lien).
     <ul class="plain">
-      <li><i class="fa-regular fa-newspaper"></i> <strong>Synthèse 1</strong> – titre, date, résumé en deux lignes.</li>
-      <li><i class="fa-regular fa-newspaper"></i> <strong>Synthèse 2</strong> – titre, date, résumé en deux lignes.</li>
+      <li><i class="fa-regular fa-newspaper"></i> <strong>Synthèse 1</strong> – titre, date, résumé.</li>
+      <li><i class="fa-regular fa-newspaper"></i> <strong>Synthèse 2</strong> – titre, date, résumé.</li>
     </ul>
+    -->
   </div>
 </section>
 
@@ -140,16 +151,13 @@
   <div class="two">
     <ul class="plain">
       <li><i class="fa-solid fa-envelope"></i> <a href="mailto:bahammou.driss69@gmail.com">bahammou.driss69@gmail.com</a></li>
-      <li><i class="fa-brands fa-linkedin"></i> <a href="https://linkedin.com/in/ton-profil" target="_blank" rel="noopener">LinkedIn</a></li>
-      <li><i class="fa-brands fa-github"></i> <a href="https://github.com/ton-pseudo" target="_blank" rel="noopener">GitHub</a></li>
+      <li><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/driss-bahammou-aaa64836a/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><i class="fa-brands fa-github"></i> <a href="https://github.com/yzd0100" target="_blank" rel="noopener">GitHub</a></li>
     </ul>
-    <!-- Remplace YOUR_ID par ton identifiant Formspree (formspree.io) -->
-    <form action="https://formspree.io/f/YOUR_ID" method="POST">
-      <label>Nom<input name="name" required></label>
-      <label>Email<input type="email" name="email" required></label>
-      <label>Message<textarea name="message" rows="4" required></textarea></label>
-      <button class="btn" type="submit">Envoyer le message</button>
-    </form>
+    <div>
+      <p>Une opportunité de stage, d'alternance ou une question sur mes projets ? Écris-moi directement.</p>
+      <a class="btn" href="mailto:bahammou.driss69@gmail.com?subject=Contact%20depuis%20ton%20portfolio"><i class="fa-solid fa-paper-plane"></i> Envoyer un e-mail</a>
+    </div>
   </div>
 </section>
 </main>
